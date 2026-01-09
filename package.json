@@ -33,9 +33,9 @@
     "poly-decomp": "^0.3.0",
     "puppeteer-core": "^5.5.0",
     "terser-webpack-plugin": "^4.2.3",
-    "webpack": "^4.46.0",
+    "webpack": "^5.104.1",
     "webpack-bundle-analyzer": "^4.4.0",
-    "webpack-cli": "^3.3.11",
+    "webpack-cli": "^6.0.1",
     "webpack-dev-server": "^3.11.1"
   },
   "scripts": {
